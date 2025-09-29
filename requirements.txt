@@ -2,3 +2,6 @@ python-telegram-bot==20.4
 websocket-client==1.6.1
 TA-Lib==0.4.24
 numpy==1.24.0
+setuptools==58.0.4
+pip==21.3.1
+
